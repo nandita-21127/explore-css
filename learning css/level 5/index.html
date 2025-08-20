@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>level -5 display property</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-size: 50px;
+
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            margin: 5px;
+            background-color: yellowgreen;
+            display: inline-block;
+        }
+
+        #box1 {
+            /* visibility: hidden; */
+            display: none;
+        }
+
+        /* relative units - percentage em*/
+
+        #first {
+            height: 200px;
+            width: 200px;
+            background-color: aqua;
+            font-size: 10px;
+        }
+
+        #second {
+            background-color: blueviolet;
+            width: 50%;
+            height: 30%;
+            font-size: 0.5rem;
+        }
+
+        #div_vh_vw {
+            height: 50vh;
+            width: 90vw;
+            background-color: brown;
+        }
+
+        /* position property */
+        .box1 {
+            background-color: seagreen;
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        #static {
+            position: static;
+        }
+
+        #relative {
+            position: relative;
+            top: 10px;
+            left: 50px;
+            z-index: 2;
+        }
+
+        #absolute {
+            position: absolute;
+            top: 2000px;
+        }
+
+        #fixed {
+            position: fixed;
+            top: 200px;
+            right: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box1" class="box">Box 1</div>
+    <div id="box2" class="box">Box 2</div>
+    <hr>
+    <!-- relative units percentage -->
+
+    body text
+
+    <div id="first">first
+        <div id="second">second</div>
+    </div>
+
+    <hr>
+    <div id="div_vh_vw">first div</div>
+
+    <hr>
+
+    <div id="static" class="box1">static</div>
+
+    <div id="relative" class="box1"> relative</div>
+
+    <div id="absolute" class="box1">absolute</div>
+
+    <div id="fixed" class="box1">fixed</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+</body>
+
+</html>

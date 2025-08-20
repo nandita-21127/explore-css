@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice set - display and position</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            padding: 5px;
+        }
+
+        nav a {
+            font-size: 20px;
+            text-decoration: none;
+            margin: 55px;
+            padding: 5px;
+        }
+
+        header {
+            background-color: chartreuse;
+            height: 30px;
+        }
+
+        #second {
+            background-color: green;
+
+            height: 50px;
+            width: 50px;
+
+            border-radius: 50%;
+
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            display: inline-block;
+            background-color: blueviolet;
+        }
+
+        #box2 {
+            z-index: 2;
+            position: absolute;
+            left: 20px;
+        }
+
+        #container {
+            border: 3px solid rgb(193, 73, 25);
+            margin: 5px;
+        }
+
+        #box4 {
+            background-color: rgb(226, 83, 183);
+            position: fixed;
+            top: 50px;
+            right: 10px;
+
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0px;
+            background-color: cadetblue;
+        }
+    </style>
+</head>
+<header>
+    <nav>
+        <a href="#">
+            home
+        </a>
+        <a href="#">
+            image
+        </a>
+        <a href="#">contact</a>
+    </nav>
+
+
+</header>
+<main>
+    <div id="second"></div>
+    <div id="container">
+        <div id="box1" class="box">box1</div>
+        <div id="box2" class="box">box2</div>
+        <div id="box3" class="box">box3</div>
+    </div>
+
+    <div id="box4" class="box">Box 4</div>
+
+    <footer>
+        <h3>this is footer of my page Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque debitis quam
+            autem delectus iste dicta tempore, quae fugiat possimus nemo cum alias doloremque laboriosam eveniet odit at
+            blanditiis. Facere, consequatur.</h3>
+    </footer>
+
+    <body>
+
+    </body>
+
+</html>
